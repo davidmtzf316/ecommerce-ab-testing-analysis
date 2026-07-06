@@ -135,7 +135,7 @@ ecommerce-ab-testing-analysis/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/your-username/ecommerce-ab-testing-analysis.git
+git clone https://github.com/davidmtzf316/ecommerce-ab-testing-analysis.git
 ```
 
 2. Install dependencies:
